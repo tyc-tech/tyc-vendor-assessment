@@ -143,7 +143,7 @@ Kraljic 矩阵策略对照：
 
 ---
 
-## 7. 与 [`tyc-supply-chain`](../tyc-supply-chain/) 的关系
+## 7. 与 [`tyc-supply-chain`](https://github.com/tyc-tech/tyc-supply-chain) 的关系
 
 | 维度 | 本仓（单 SKILL）| `tyc-supply-chain`（6 SKILL）|
 |------|---------------|-----------------------------|
